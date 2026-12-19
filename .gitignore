@@ -7,3 +7,6 @@ __pycache__/
 .vscode/
 *.uf2
 
+.DS_Store
+docs/SESSION_EXPORT.json
+docs/SESSION_TRANSCRIPT.md
